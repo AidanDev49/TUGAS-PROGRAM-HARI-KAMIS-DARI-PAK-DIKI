@@ -1,0 +1,38 @@
+nilai falsy :
+1.false
+2.0 = ini bukan nilai
+3."" = ini nilai walaupun kosong 
+4.null
+5.underfined
+6.NaN
+
+nilai truttie :
+1.
+2.
+3.
+4.
+
+operator ternary :
+short and if else
+
+operator string :
+ora tau ya tadi
+
+control flow? :
+alur jalannya program
+looping itu hal yang selalu berulang ulang
+
+for Loop :
+Loop paling umum.
+
+contoh:
+for (let i =1; i <=5; i++) {
+    console.log(i);
+}
+menginisialisasi = i =1;
+kondisi = <=5
+step = i++
+
+while & do while :
+
+for of & for in :
